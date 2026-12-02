@@ -8,11 +8,11 @@ Ce bloc couvre les bases de l'acquisition : ce que devient un fichier supprimé,
 |---|---|---|---|
 | [SP 1](sp01-recuperation-fichiers/README.md) | Récupération de fichiers supprimés | EaseUS, Recuva | Terminée |
 | [SP 2](sp02-calcul-hash/README.md) | Calcul de hash | PowerShell `Get-FileHash`, `sha256sum`, VirusTotal | Terminée |
-| SP 3 | Image d'une partition | FTK Imager | À faire |
+| [SP 3](sp03-image-partition/README.md) | Image d'une partition | FTK Imager, PowerShell | Terminée |
 | SP 4 | Formatage rapide et formatage complet | Gestion des disques, Recuva | À faire |
 | SP 5 | Signatures de fichiers | Éditeur hexadécimal | À faire |
 
 ## Fil conducteur
 
 - En SP 1, deux fichiers (`image_gif.gif` et `image_png.png`) ont la même taille ; en SP 2, ils ont le même hash : c'est le même contenu. La SP 5 dira lequel porte une fausse extension.
-- En SP 1, aucun outil ne retrouve les fichiers supprimés par Maj + Suppr. La SP 3 refera l'analyse sur une image de la partition.
+- En SP 1, aucun outil ne retrouve les fichiers supprimés par Maj + Suppr. E: ayant été reformatée avant la SP 3, la question reste ouverte ; la SP 4 étudie ce qui subsiste après un formatage.

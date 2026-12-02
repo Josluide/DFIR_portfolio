@@ -6,8 +6,8 @@
 |---|---|---|---|
 | 1 | SP 1 — Récupération de fichiers supprimés | Terminée | 1er déc. 2026 |
 | 1 | SP 2 — Calcul de hash | Terminée | 2 déc. 2026 |
-| 1 | SP 3 — Image de partition (FTK Imager) | **Prochaine** | |
-| 1 | SP 4 — Formatage rapide vs complet | À faire | |
+| 1 | SP 3 — Image de partition (FTK Imager) | Terminée | 2 déc. 2026 |
+| 1 | SP 4 — Formatage rapide vs complet | **Prochaine** | |
 | 1 | SP 5 — Signatures de fichiers | À faire | |
 
 ## Ajouter une SP
