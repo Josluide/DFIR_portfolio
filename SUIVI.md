@@ -1,0 +1,33 @@
+# Suivi de l'avancement
+
+*Mis à jour le 2 décembre 2026.*
+
+| Bloc | SP | Statut | Date |
+|---|---|---|---|
+| 1 | SP 1 — Récupération de fichiers supprimés | Terminée | 1er déc. 2026 |
+| 1 | SP 2 — Calcul de hash | Terminée | 2 déc. 2026 |
+| 1 | SP 3 — Image de partition (FTK Imager) | **Prochaine** | |
+| 1 | SP 4 — Formatage rapide vs complet | À faire | |
+| 1 | SP 5 — Signatures de fichiers | À faire | |
+
+## Ajouter une SP
+
+1. Créer un dossier `blocN-theme/spNN-sujet/` (numéro sur deux chiffres : `sp03`, `sp10`).
+2. Y placer `README.md` (le rapport) et un dossier `images/` avec les captures nommées `01-description.png`, `02-…`.
+3. Dans le rapport, insérer chaque capture avec `![légende](images/01-description.png)`.
+4. Mettre à jour le tableau du `README.md` du bloc et le tableau ci-dessus.
+5. Ne jamais supprimer ni renommer le dossier d'une autre SP.
+
+## Structure d'un rapport
+
+Objectif · Outils et environnement · Étapes · Analyse des résultats (pas seulement des captures) · Problèmes rencontrés · Réflexion critique et comparaison des outils · Conclusion.
+
+## Envoyer une SP sur GitHub (ligne de commande)
+
+```powershell
+cd $HOME\Documents\DFIR_portfolio
+git pull                                   # récupérer la dernière version d'abord
+git add bloc1-acquisition SUIVI.md         # le nouveau dossier + les index modifiés
+git commit -m "SP 3 : image de partition avec FTK Imager"
+git push
+```

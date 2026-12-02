@@ -1,0 +1,48 @@
+# DFIR Portfolio — Investigation numérique
+
+Portfolio de travaux pratiques en investigation numérique (Digital Forensics & Incident Response), réalisés dans un laboratoire virtuel personnel.
+
+**Auteur :** Josluide — Étudiant en Licence 3 Sécurité informatique (IFRI / UAC, Bénin)
+**Objectif :** acquérir une méthode rigoureuse d'acquisition, d'analyse et de restitution de preuves numériques.
+
+## Principes suivis
+
+- On ne travaille jamais sur l'original : toujours sur une copie.
+- L'intégrité est vérifiée par empreinte cryptographique (SHA-256).
+- Chaque manipulation est datée et consignée (journal de bord, chaîne de traçabilité).
+- Les conclusions s'appuient sur des faits observés et précisent leurs limites.
+- Toutes les données manipulées sont des fichiers de test créés pour l'exercice. Aucune donnée personnelle réelle.
+
+## Laboratoire
+
+| Élément | Détail |
+|---|---|
+| Hyperviseur | VMware Workstation |
+| VM d'analyse Windows | Windows 10 Pro 22H2 x64 — 4,3 Go RAM, 4 vCPU, disque 60 Go, réseau NAT, fuseau UTC+01:00 |
+| VM Linux | Kali Linux (image VMware officielle) |
+
+## Sommaire
+
+| Bloc | Thème | Statut |
+|---|---|---|
+| [Bloc 1](bloc1-acquisition/README.md) | Acquisition et récupération de données (SP 1 à 5) | En cours (SP 1 et 2 terminées) |
+
+Avancement détaillé et méthode d'ajout : [SUIVI.md](SUIVI.md).
+
+## Organisation du dépôt
+
+```
+bloc1-acquisition/
+  README.md                     index du bloc
+  sp01-recuperation-fichiers/
+    README.md                   rapport de la SP
+    images/                     captures d'écran
+  sp02-calcul-hash/
+  ...
+```
+
+Chaque séquence pratique (SP) a son propre dossier, avec son rapport et ses captures.
+
+## Compétences mises en œuvre
+
+Récupération de fichiers supprimés · Analyse de la corbeille Windows ($I / $R, SID) · Systèmes de fichiers NTFS · Partitionnement MBR · Calcul et comparaison de hash · Imagerie de partition · Analyse de signatures de fichiers
