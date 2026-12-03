@@ -10,9 +10,13 @@ Ce bloc couvre les bases de l'acquisition : ce que devient un fichier supprimé,
 | [SP 2](sp02-calcul-hash/README.md) | Calcul de hash | PowerShell `Get-FileHash`, `sha256sum`, VirusTotal | Terminée |
 | [SP 3](sp03-image-partition/README.md) | Image d'une partition | FTK Imager, PowerShell | Terminée |
 | [SP 4](sp04-formatage/README.md) | Formatage rapide et formatage complet | PowerShell, FTK Imager | Terminée |
-| SP 5 | Signatures de fichiers | Éditeur hexadécimal | À faire |
+| [SP 5](sp05-signatures/README.md) | Signatures de fichiers | PowerShell, hexed.it | Terminée |
+| SP 6 | Convertir une image E01 en dd | FTK Imager | À faire |
+| SP 7 | Monter une image sur Linux | Kali Linux | À faire |
+| SP 8 | Récupérer une partition perdue ou supprimée | TestDisk | À faire |
+| SP 9 | Récupérer une partition supprimée puis fusionnée | TestDisk | À faire |
 
 ## Fil conducteur
 
-- En SP 1, deux fichiers (`image_gif.gif` et `image_png.png`) ont la même taille ; en SP 2, ils ont le même hash : c'est le même contenu. La SP 5 dira lequel porte une fausse extension.
+- En SP 1, deux fichiers (`image_gif.gif` et `image_png.png`) ont la même taille ; en SP 2, ils ont le même hash : c'est le même contenu. La SP 5 le confirme par la signature : `image_gif.gif` est un PNG (`89 50 4E 47`) sous une fausse extension.
 - En SP 1, aucun outil ne retrouve les fichiers supprimés par Maj + Suppr. E: ayant été reformatée avant la SP 3, la question reste ouverte ; la SP 4 montre qu'après un formatage rapide, 299 999 lignes sur 300 000 d'un fichier témoin restent lisibles, et aucune après un formatage complet.
