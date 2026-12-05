@@ -1,6 +1,6 @@
 # Suivi de l'avancement
 
-*Mis à jour le 3 décembre 2026.*
+*Mis à jour le 5 décembre 2026.*
 
 | Bloc | SP | Statut | Date |
 |---|---|---|---|
@@ -9,8 +9,8 @@
 | 1 | SP 3 — Image de partition (FTK Imager) | Terminée | 2 déc. 2026 |
 | 1 | SP 4 — Formatage rapide vs complet | Terminée | 3 déc. 2026 |
 | 1 | SP 5 — Signatures de fichiers | Terminée | 3 déc. 2026 |
-| 1 | SP 6 — Convertir une image E01 en dd | **Prochaine** | |
-| 1 | SP 7 — Monter une image sur Linux | À faire | |
+| 1 | SP 6 — Convertir une image E01 en dd | Terminée | 5 déc. 2026 |
+| 1 | SP 7 — Monter une image sur Linux | **Prochaine** | |
 | 1 | SP 8 — Récupérer une partition perdue | À faire | |
 | 1 | SP 9 — Partition supprimée puis fusionnée | À faire | |
 
