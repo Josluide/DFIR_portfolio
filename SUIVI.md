@@ -11,8 +11,8 @@
 | 1 | SP 5 — Signatures de fichiers | Terminée | 3 déc. 2026 |
 | 1 | SP 6 — Convertir une image E01 en dd | Terminée | 5 déc. 2026 |
 | 1 | SP 7 — Monter une image sur Linux | Terminée | 5 déc. 2026 |
-| 1 | SP 8 — Récupérer une partition perdue | **Prochaine** | |
-| 1 | SP 9 — Partition supprimée puis fusionnée | À faire | |
+| 1 | SP 8 — Récupérer une partition perdue | Terminée | 5 déc. 2026 |
+| 1 | SP 9 — Partition supprimée puis fusionnée | **Prochaine** | |
 
 ## Ajouter une SP
 

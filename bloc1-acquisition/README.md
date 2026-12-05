@@ -13,8 +13,8 @@ Ce bloc couvre les bases de l'acquisition : ce que devient un fichier supprimé,
 | [SP 5](sp05-signatures/README.md) | Signatures de fichiers | PowerShell, hexed.it | Terminée |
 | [SP 6](sp06-e01-vers-dd/README.md) | Convertir une image E01 en dd | FTK Imager, PowerShell | Terminée |
 | [SP 7](sp07-montage-linux/README.md) | Monter une image sur Linux | Kali Linux, `mount` | Terminée |
-| SP 8 | Récupérer une partition perdue ou supprimée | TestDisk | À faire |
-| SP 9 | Récupérer une partition supprimée puis fusionnée | TestDisk | À faire |
+| [SP 8](sp08-partition-supprimee/README.md) | Récupérer une partition perdue ou supprimée | EaseUS, TestDisk, PowerShell | Terminée |
+| SP 9 | Récupérer une partition supprimée puis fusionnée | R-Studio, EaseUS | À faire |
 
 ## Fil conducteur
 
