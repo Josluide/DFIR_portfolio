@@ -12,7 +12,8 @@
 | 1 | SP 6 — Convertir une image E01 en dd | Terminée | 5 déc. 2026 |
 | 1 | SP 7 — Monter une image sur Linux | Terminée | 5 déc. 2026 |
 | 1 | SP 8 — Récupérer une partition perdue | Terminée | 5 déc. 2026 |
-| 1 | SP 9 — Partition supprimée puis fusionnée | **Prochaine** | |
+| 1 | SP 9 — Partition supprimée puis fusionnée | Terminée | 7 déc. 2026 |
+| 2 | SP 10 — Récupérer les hash LM et NTLM d'un système | **Prochaine** | |
 
 ## Ajouter une SP
 
