@@ -7,4 +7,4 @@ Techniques utilisées pour dissimuler des preuves (mots de passe, stéganographi
 | SP | Sujet | Outils | Statut |
 |---|---|---|---|
 | [SP 10](sp10-hash-ntlm/README.md) | Extraire et casser un hash NTLM | mimikatz, John the Ripper | Terminée |
-| SP 11 | Cassage de mot de passe applicatif | John the Ripper | À faire |
+| [SP 11](sp11-mdp-fichiers/README.md) | Casser le mot de passe de fichiers protégés | Hashcat, `*2john` | Terminée |

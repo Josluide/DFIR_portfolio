@@ -14,7 +14,8 @@
 | 1 | SP 8 — Récupérer une partition perdue | Terminée | 5 déc. 2026 |
 | 1 | SP 9 — Partition supprimée puis fusionnée | Terminée | 7 déc. 2026 |
 | 2 | SP 10 — Récupérer les hash LM et NTLM d'un système | Terminée | 7 déc. 2026 |
-| 2 | SP 11 — Cassage de mot de passe applicatif | **Prochaine** | |
+| 2 | SP 11 — Casser le mot de passe de fichiers protégés | Terminée | 7 déc. 2026 |
+| 2 | SP 12 — Introduction à la stéganographie | **Prochaine** | |
 
 ## Ajouter une SP
 
