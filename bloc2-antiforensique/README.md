@@ -1,0 +1,10 @@
+# Bloc 2 — Méthodes anti-forensiques
+
+[← Retour au dépôt](../README.md)
+
+Techniques utilisées pour dissimuler des preuves (mots de passe, stéganographie, flux cachés) et moyens de les contourner en investigation.
+
+| SP | Sujet | Outils | Statut |
+|---|---|---|---|
+| [SP 10](sp10-hash-ntlm/README.md) | Extraire et casser un hash NTLM | mimikatz, John the Ripper | Terminée |
+| SP 11 | Cassage de mot de passe applicatif | John the Ripper | À faire |
