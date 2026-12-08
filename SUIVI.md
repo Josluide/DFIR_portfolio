@@ -17,7 +17,8 @@
 | 2 | SP 11 — Casser le mot de passe de fichiers protégés | Terminée | 7 déc. 2026 |
 | 2 | SP 12 — Introduction à la stéganographie | Terminée | 8 déc. 2026 |
 | 2 | SP 13 — Alternate Data Streams | Terminée | 8 déc. 2026 |
-| 2 | SP 14 — Corbeille Windows | **Prochaine** | |
+| 2 | SP 14 — Corbeille Windows | Terminée | 8 déc. 2026 |
+| 3 | SP 15 — Acquisition de données volatiles (Windows) | **Prochaine** | |
 
 ## Ajouter une SP
 
