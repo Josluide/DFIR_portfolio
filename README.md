@@ -26,7 +26,7 @@ Portfolio de travaux pratiques en investigation numérique (Digital Forensics & 
 | Bloc | Thème | Statut |
 |---|---|---|
 | [Bloc 1](bloc1-acquisition/README.md) | Acquisition et récupération de données (SP 1 à 9) | Terminé |
-| [Bloc 2](bloc2-antiforensique/README.md) | Méthodes anti-forensiques | En cours (SP 10 et 11 terminées) |
+| [Bloc 2](bloc2-antiforensique/README.md) | Méthodes anti-forensiques | En cours (SP 10 à 12 terminées) |
 
 Avancement détaillé et méthode d'ajout : [SUIVI.md](SUIVI.md).
 

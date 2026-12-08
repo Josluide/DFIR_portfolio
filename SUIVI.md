@@ -15,7 +15,8 @@
 | 1 | SP 9 — Partition supprimée puis fusionnée | Terminée | 7 déc. 2026 |
 | 2 | SP 10 — Récupérer les hash LM et NTLM d'un système | Terminée | 7 déc. 2026 |
 | 2 | SP 11 — Casser le mot de passe de fichiers protégés | Terminée | 7 déc. 2026 |
-| 2 | SP 12 — Introduction à la stéganographie | **Prochaine** | |
+| 2 | SP 12 — Introduction à la stéganographie | Terminée | 8 déc. 2026 |
+| 2 | SP 13 — Alternate Data Streams | **Prochaine** | |
 
 ## Ajouter une SP
 
