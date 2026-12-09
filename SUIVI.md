@@ -21,7 +21,8 @@
 | 3 | SP 15 — Acquisition de données volatiles (Windows) | Terminée | 9 déc. 2026 |
 | 3 | SP 16 — Acquisition de données volatiles (Linux) | Terminée | 9 déc. 2026 |
 | 3 | SP 17 — Acquisition de données non-volatiles (Linux) | Terminée | 9 déc. 2026 |
-| 3 | SP 18 — Capture de la RAM | **Prochaine** | |
+| 3 | SP 18 — Capture de la RAM | Terminée | 9 déc. 2026 |
+| 3 | SP 19 — Analyse d'une capture RAM Windows (Volatility) | **Prochaine** | |
 
 ## Ajouter une SP
 

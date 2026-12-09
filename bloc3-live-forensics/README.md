@@ -10,6 +10,7 @@ perdu à l'extinction.
 | [SP 15](sp15-donnees-volatiles-windows/README.md) | Données volatiles (Windows) — LogonSessions, netstat, tasklist | Terminée |
 | [SP 16](sp16-donnees-volatiles-linux/README.md) | Données volatiles (Linux) — who/w, ps, ss, /proc, lsof | Terminée |
 | [SP 17](sp17-donnees-non-volatiles-linux/README.md) | Données non-volatiles (Linux) — passwd/group, cron, stat/file/exiftool | Terminée |
-| SP 18 | Capture de la RAM (FTK Imager, Belkasoft, LiME) | Prochaine |
+| [SP 18](sp18-capture-ram/README.md) | Capture de la RAM — WinPmem (Windows), LiME (Linux, documenté) | Terminée |
+| SP 19 | Analyse d'une capture RAM Windows (Volatility) | Prochaine |
 
 Chaque SP a son dossier `spNN-sujet/` avec `README.md` et `images/`.
