@@ -20,6 +20,8 @@
 | 2 | SP 14 — Corbeille Windows | Terminée | 8 déc. 2026 |
 | 3 | SP 15 — Acquisition de données volatiles (Windows) | Terminée | 9 déc. 2026 |
 | 3 | SP 16 — Acquisition de données volatiles (Linux) | Terminée | 9 déc. 2026 |
+| 3 | SP 17 — Acquisition de données non-volatiles (Linux) | Terminée | 9 déc. 2026 |
+| 3 | SP 18 — Capture de la RAM | **Prochaine** | |
 
 ## Ajouter une SP
 
