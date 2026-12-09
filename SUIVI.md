@@ -22,7 +22,8 @@
 | 3 | SP 16 — Acquisition de données volatiles (Linux) | Terminée | 9 déc. 2026 |
 | 3 | SP 17 — Acquisition de données non-volatiles (Linux) | Terminée | 9 déc. 2026 |
 | 3 | SP 18 — Capture de la RAM | Terminée | 9 déc. 2026 |
-| 3 | SP 19 — Analyse d'une capture RAM Windows (Volatility) | **Prochaine** | |
+| 3 | SP 19 — Analyse d'une capture RAM Windows (Volatility) | Terminée | 9 déc. 2026 |
+| 3 | SP 20 — Extraction de fichiers depuis la RAM (PhotoRec) | **Prochaine** | |
 
 ## Ajouter une SP
 

@@ -11,6 +11,7 @@ perdu à l'extinction.
 | [SP 16](sp16-donnees-volatiles-linux/README.md) | Données volatiles (Linux) — who/w, ps, ss, /proc, lsof | Terminée |
 | [SP 17](sp17-donnees-non-volatiles-linux/README.md) | Données non-volatiles (Linux) — passwd/group, cron, stat/file/exiftool | Terminée |
 | [SP 18](sp18-capture-ram/README.md) | Capture de la RAM — WinPmem (Windows), LiME (Linux, documenté) | Terminée |
-| SP 19 | Analyse d'une capture RAM Windows (Volatility) | Prochaine |
+| [SP 19](sp19-analyse-ram-volatility/README.md) | Analyse d'une capture RAM (Volatility3) — info, pslist, pstree, netscan | Terminée |
+| SP 20 | Extraction de fichiers depuis la RAM (PhotoRec) | Prochaine |
 
 Chaque SP a son dossier `spNN-sujet/` avec `README.md` et `images/`.
