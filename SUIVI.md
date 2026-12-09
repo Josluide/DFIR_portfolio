@@ -1,6 +1,6 @@
 # Suivi de l'avancement
 
-*Mis à jour le 5 décembre 2026.*
+*Mis à jour le 9 décembre 2026.*
 
 | Bloc | SP | Statut | Date |
 |---|---|---|---|
@@ -18,7 +18,8 @@
 | 2 | SP 12 — Introduction à la stéganographie | Terminée | 8 déc. 2026 |
 | 2 | SP 13 — Alternate Data Streams | Terminée | 8 déc. 2026 |
 | 2 | SP 14 — Corbeille Windows | Terminée | 8 déc. 2026 |
-| 3 | SP 15 — Acquisition de données volatiles (Windows) | **Prochaine** | |
+| 3 | SP 15 — Acquisition de données volatiles (Windows) | Terminée | 9 déc. 2026 |
+| 3 | SP 16 — Acquisition de données volatiles (Linux) | **Prochaine** | |
 
 ## Ajouter une SP
 
