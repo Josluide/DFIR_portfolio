@@ -19,7 +19,7 @@
 | 2 | SP 13 — Alternate Data Streams | Terminée | 8 déc. 2026 |
 | 2 | SP 14 — Corbeille Windows | Terminée | 8 déc. 2026 |
 | 3 | SP 15 — Acquisition de données volatiles (Windows) | Terminée | 9 déc. 2026 |
-| 3 | SP 16 — Acquisition de données volatiles (Linux) | **Prochaine** | |
+| 3 | SP 16 — Acquisition de données volatiles (Linux) | Terminée | 9 déc. 2026 |
 
 ## Ajouter une SP
 

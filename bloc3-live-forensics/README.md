@@ -7,6 +7,6 @@ volatilité** (RFC 3227) : collecter le plus volatile en premier, car tout est p
 | SP | Sujet | Statut |
 |---|---|---|
 | [SP 15](sp15-donnees-volatiles-windows/README.md) | Acquisition de données volatiles (Windows) — LogonSessions, netstat, tasklist | Terminée |
-| SP 16 | Acquisition de données volatiles (Linux) | Prochaine |
+| [SP 16](sp16-donnees-volatiles-linux/README.md) | Acquisition de données volatiles (Linux) — who/w, ps, ss, /proc, lsof | Terminée |
 
 Chaque SP a son dossier `spNN-sujet/` avec `README.md` et `images/`.
