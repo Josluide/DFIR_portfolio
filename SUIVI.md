@@ -24,7 +24,8 @@
 | 3 | SP 18 — Capture de la RAM | Terminée | 9 déc. 2026 |
 | 3 | SP 19 — Analyse d'une capture RAM Windows (Volatility) | Terminée | 9 déc. 2026 |
 | 3 | SP 20 — Extraction de fichiers depuis la RAM (PhotoRec) | Terminée | 10 déc. 2026 |
-| 3 | SP 21 — Analyse de RAM avec bulk_extractor | **Prochaine** | |
+| 3 | SP 21 — Analyse de RAM avec bulk_extractor | Terminée | 10 déc. 2026 |
+| 3 | SP 22 — Analyse de données de navigateur (Firefox) | **Prochaine** | |
 
 ## Ajouter une SP
 

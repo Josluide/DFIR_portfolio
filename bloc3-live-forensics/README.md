@@ -13,6 +13,7 @@ perdu à l'extinction.
 | [SP 18](sp18-capture-ram/README.md) | Capture de la RAM — WinPmem (Windows), LiME (Linux, documenté) | Terminée |
 | [SP 19](sp19-analyse-ram-volatility/README.md) | Analyse d'une capture RAM (Volatility3) — info, pslist, pstree, netscan | Terminée |
 | [SP 20](sp20-extraction-fichiers-ram/README.md) | Extraction de fichiers depuis la RAM (PhotoRec) — file carving | Terminée |
-| SP 21 | Analyse de RAM avec bulk_extractor | Prochaine |
+| [SP 21](sp21-bulk-extractor/README.md) | Analyse de RAM avec bulk_extractor — features (mails, URLs, clés) | Terminée |
+| SP 22 | Analyse de données de navigateur (Firefox) | Prochaine |
 
 Chaque SP a son dossier `spNN-sujet/` avec `README.md` et `images/`.
