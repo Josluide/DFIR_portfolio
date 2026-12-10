@@ -14,6 +14,8 @@ perdu à l'extinction.
 | [SP 19](sp19-analyse-ram-volatility/README.md) | Analyse d'une capture RAM (Volatility3) — info, pslist, pstree, netscan | Terminée |
 | [SP 20](sp20-extraction-fichiers-ram/README.md) | Extraction de fichiers depuis la RAM (PhotoRec) — file carving | Terminée |
 | [SP 21](sp21-bulk-extractor/README.md) | Analyse de RAM avec bulk_extractor — features (mails, URLs, clés) | Terminée |
-| SP 22 | Analyse de données de navigateur (Firefox) | Prochaine |
+| [SP 22](sp22-donnees-navigateur/README.md) | Données de navigateur (Firefox) — places.sqlite via sqlite3 | Terminée |
+
+**Bloc 3 terminé** (SP 15 à 22).
 
 Chaque SP a son dossier `spNN-sujet/` avec `README.md` et `images/`.
