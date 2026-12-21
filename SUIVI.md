@@ -28,7 +28,7 @@
 | 3 | SP 22 — Analyse de données de navigateur (Firefox) | Terminée | 10 déc. 2026 |
 | 4 | SP 23 — Registre Windows (Run, USBSTOR, UserAssist) | Terminée | 21 déc. 2026 |
 | 4 | SP 24 — Preuve d'exécution (Prefetch / AmCache) | Terminée | 21 déc. 2026 |
-| 4 | SP 25 — Journaux d'événements Windows | **Prochaine** | |
+| 4 | SP 25 — Journaux d'événements Windows | Terminée | 21 déc. 2026 |
 
 ## Ajouter une SP
 
