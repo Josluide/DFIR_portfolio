@@ -27,7 +27,8 @@
 | 3 | SP 21 — Analyse de RAM avec bulk_extractor | Terminée | 10 déc. 2026 |
 | 3 | SP 22 — Analyse de données de navigateur (Firefox) | Terminée | 10 déc. 2026 |
 | 4 | SP 23 — Registre Windows (Run, USBSTOR, UserAssist) | Terminée | 21 déc. 2026 |
-| 4 | SP 24 — Exécution de programmes (Prefetch / AmCache) | **Prochaine** | |
+| 4 | SP 24 — Preuve d'exécution (Prefetch / AmCache) | Terminée | 21 déc. 2026 |
+| 4 | SP 25 — Journaux d'événements Windows | **Prochaine** | |
 
 ## Ajouter une SP
 
