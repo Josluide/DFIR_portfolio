@@ -28,6 +28,10 @@ Portfolio de travaux pratiques en investigation numérique (Digital Forensics & 
 | [Bloc 1](bloc1-acquisition/README.md) | Acquisition et récupération de données (SP 1 à 9) | Terminé |
 | [Bloc 2](bloc2-antiforensique/README.md) | Méthodes anti-forensiques (SP 10 à 14) | Terminé |
 | [Bloc 3](bloc3-live-forensics/README.md) | Live forensics (volatiles, RAM, navigateur) (SP 15 à 22) | Terminé |
+| [Bloc 4](bloc4-artefacts-windows/README.md) | Artefacts Windows (registre, exécution, logs) | En cours |
+
+Les blocs 1 à 3 correspondent au TP de formation (22 séquences). Les blocs suivants sont une **extension**
+pour approfondir les compétences d'investigation (artefacts Windows, logs, Autopsy, analyse de processus).
 
 Avancement détaillé et méthode d'ajout : [SUIVI.md](SUIVI.md).
 

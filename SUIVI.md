@@ -26,7 +26,8 @@
 | 3 | SP 20 — Extraction de fichiers depuis la RAM (PhotoRec) | Terminée | 10 déc. 2026 |
 | 3 | SP 21 — Analyse de RAM avec bulk_extractor | Terminée | 10 déc. 2026 |
 | 3 | SP 22 — Analyse de données de navigateur (Firefox) | Terminée | 10 déc. 2026 |
-| 4 | SP 23 — Bloc 4 (artefacts Windows / registre) | **Prochaine** | |
+| 4 | SP 23 — Registre Windows (Run, USBSTOR, UserAssist) | Terminée | 21 déc. 2026 |
+| 4 | SP 24 — Exécution de programmes (Prefetch / AmCache) | **Prochaine** | |
 
 ## Ajouter une SP
 
