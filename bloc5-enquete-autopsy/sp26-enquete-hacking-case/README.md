@@ -38,8 +38,13 @@ Analyser l'image disque d'un ordinateur portable abandonné (scénario officiel 
 | Q | Réponse | Source |
 |---|---|---|
 | Q2 — Système d'exploitation | **Microsoft Windows XP** (build 2600) | Data Artifacts → Operating System Information |
+| Q3 — Date d'installation | **2004-08-19 22:48:27 UTC** | registre `SOFTWARE` (voir §Registre) |
+| Q4 — Fuseau horaire | **Central Standard Time (UTC−6)** | registre `SYSTEM` |
 | Q5 — Propriétaire enregistré | **Greg Schardt** | idem (champ *Owner*) |
 | Q6 — Nom de l'ordinateur | **N-1A9ODN6ZXK4LQ** | idem (champ *Name*) |
+| Q7 — Domaine | **aucun domaine** (groupe de travail, nom = `N-1A9ODN6ZXK4LQ`) | Look@LAN `irunin.ini` |
+| Q8 — Dernier arrêt | **2004-08-27 15:46:33 UTC** (10:46:33 heure locale Central) | registre `SYSTEM` |
+| Q9 — Nombre de comptes | **5** (Administrator, Guest, HelpAssistant, SUPPORT_388945a0, Mr. Evil) *(à confirmer : SAM protégé)* | registre `SAM` |
 | Q10 — Compte principal | **Mr. Evil** | profil `Documents and Settings\Mr. Evil` |
 
 ![Operating System Information : Windows XP, nom de machine](images/01-os-info-windows-xp.png)
@@ -146,13 +151,98 @@ Cookie:     ... MSPAuth=… MSPProf=…
 
 **Analyse — le cœur de l'affaire :** la capture contient non seulement l'adresse visitée (la messagerie mobile de la victime) mais surtout ses **cookies d'authentification MSN Passport (`MSPAuth`, `MSPProf`) en clair**. Intercepter ces cookies permet de **détourner la session** et d'accéder au compte de la victime **sans son mot de passe**. C'est la matérialisation directe de l'accusation : se placer en écoute sur un réseau Wi-Fi et voler des sessions/identifiants.
 
+### Q21-Q22 — Messagerie instantanée (mIRC)
+
+Le fichier **`Program Files\mIRC\mirc.ini`** (section `[mirc]`) donne les paramètres d'identité IRC :
+
+| Q | Réponse |
+|---|---|
+| Q21 — Paramètres mIRC affichés en ligne | nick **Mr**, alt-nick **mrevilrulez**, user **Mini Me**, email **none@of.ya**, serveur **Undernet** (`losangeles.ca.us.undernet.org:6660`) |
+
+![mirc.ini section [mirc]](images/11-mirc-parametres.png)
+
+Les **canaux fréquentés** se lisent dans les noms des fichiers de log (`Program Files\mIRC\logs\`) :
+
+| Q | Réponse |
+|---|---|
+| Q22 — 3 canaux IRC rejoints | **#Elite.Hackers** · **#ISO-WAREZ** · **#ushells** (+ #Chataholics, #CyberCafe, #houston, #LuxShell, #mp3xserv…) |
+
+![Dossier logs mIRC : canaux IRC](images/12-irc-canaux.png)
+
+**Analyse :** l'alt-nick **`mrevilrulez`** recoupe l'alias Mr. Evil déjà vu partout, et les salons (**hackers**, **warez**, **shells**) confirment son milieu.
+
+### Q13-Q15 — Cartes réseau, IP et MAC
+
+Le fichier de config de **Look@LAN** (`Program Files\Look@LAN\irunin.ini`, section `[Variables]`) :
+
+```
+%LANHOST%   = N-1A9ODN6ZXK4LQ
+%LANUSER%   = Mr. Evil
+%LANIP%     = 192.168.1.111
+%LANNIC%    = 0010a4933e09
+```
+
+| Q | Réponse |
+|---|---|
+| Q13 — Cartes réseau | **Compaq WL110 Wireless LAN PC Card** (Wi-Fi) et **Xircom CardBus Ethernet 100 + Modem 56** (registre `SOFTWARE\…\NetworkCards`) |
+| Q14 — IP / MAC | **192.168.1.111** / **00:10:A4:93:3E:09** |
+| Q15 — NIC utilisée pour Look@LAN | **Xircom** (OUI `00:10:A4` = Xircom, les 3 premiers octets de la MAC) |
+
+![irunin.ini : IP, MAC, host, user](images/13-looklan-ip-mac.png)
+
+![Cartes réseau dans le registre](images/16-cartes-reseau.png)
+
+**Méthode à retenir :** les **3 premiers octets d'une adresse MAC** (l'OUI) identifient le fabricant via la base IEEE. La carte **Compaq WL110** est l'adaptateur **Wi-Fi** — celui qui a servi à intercepter le trafic sans fil.
+
+### Q28-Q30 — Corbeille et fichiers supprimés
+
+La corbeille XP (`RECYCLER\S-1-5-21-…-1003`, le SID de Mr. Evil) contient `Dc1.exe`→`Dc4.exe`, `desktop.ini` et l'index `INFO2`.
+
+| Q | Réponse |
+|---|---|
+| Q28 — Exécutables dans la corbeille | **4** (`Dc1.exe` à `Dc4.exe`) |
+| Q29 — Vraiment supprimés ? | **Non** — mis à la corbeille = déplacés + renommés, donc récupérables |
+| Q30 — Fichiers déclarés supprimés par le système | **365** (File System) / 1371 (incluant orphelins et carvés) *(à confirmer au corrigé)* |
+
+Le fichier **`INFO2`** révèle les **noms d'origine** des 4 exécutables : `lalsetup250.exe` (Look@LAN), `netstumblerinstaller_0_4_0.exe`, `WinPcap_3_01_a.exe`, `ethereal-setup-0.10.6.exe` → ce sont **les installeurs de ses outils de sniffing/wardriving**, installés depuis le Bureau puis jetés. Corroboration directe de la Q16.
+
+![INFO2 : noms d'origine des installeurs supprimés](images/14-corbeille-info2.png)
+
+> **Rappel de cours (vs SP14) :** XP utilise `RECYCLER\<SID>` + `Dc<n>.<ext>` + index `INFO2` ; Vista et + utilisent `$Recycle.Bin\<SID>` + paires `$I`/`$R`. Même principe, deux formats.
+
+### Analyse du registre en ligne de commande (hors-ligne)
+
+Autopsy n'affiche pas directement certaines valeurs du registre (date d'install, fuseau, arrêt, comptes). Méthode employée (CLI, hors-ligne) :
+
+1. **Extraire** la ruche voulue depuis Autopsy (clic droit → *Extract File* sur `WINDOWS\system32\config\{SOFTWARE,SYSTEM,SAM}`).
+2. **Monter** la ruche sans toucher au système analysé : `reg load HKLM\Offline<X> C:\Cases\hives\<RUCHE>`.
+3. **Lire** avec `reg query`, puis `reg unload` pour nettoyer.
+
+**Q3 — Date d'installation** (`SOFTWARE\Microsoft\Windows NT\CurrentVersion\InstallDate`, un timestamp Unix) :
+```
+InstallDate = 0x41252e3b  →  2004-08-19 22:48:27 UTC
+```
+![Registre CurrentVersion : InstallDate, RegisteredOwner](images/15-registre-install-owner.png)
+
+**Q4 — Fuseau horaire** (`SYSTEM\ControlSet001\Control\TimeZoneInformation`) : `StandardName = Central Standard Time`, `Bias = 0x168` (360 min = UTC−6).
+![TimeZoneInformation](images/17-fuseau-horaire.png)
+
+**Q8 — Dernier arrêt** (`SYSTEM\ControlSet001\Control\Windows\ShutdownTime`, un FILETIME 8 octets little-endian) : `C4FC00074D8CC401` → `0x01C48C4D0700FCC4` → **2004-08-27 15:46:33 UTC**.
+![ShutdownTime converti](images/18-dernier-arret.png)
+
+> **Leçon forensique majeure (contrôle de cohérence) :** une première lecture de l'octet donnait une date d'arrêt au **27 octobre 2004** — or le portable a été **saisi le 20 septembre 2004**. Une date d'extinction *postérieure* à la saisie est **impossible** → cela a révélé une **erreur de lecture d'un octet** (`8C` lu `BC`). Toujours **recouper une date avec le contexte de l'affaire**.
+
+**Q9 — Nombre de comptes** (`SAM\Domains\Account\Users\Names`) : lecture refusée (**Access is denied**) car la ruche **SAM** n'est lisible que par le compte SYSTEM — la même protection que **mimikatz** devait contourner en SP10. D'après l'analyse standard : **5 comptes** (Administrator, Guest, HelpAssistant, SUPPORT_388945a0, Mr. Evil), à confirmer avec un parseur SAM (RegRipper `samparse`) ou le corrigé NIST.
+
 ## Problèmes rencontrés
 
 - **Conflit de dossier à la création du case** : l'image était dans `C:\Cases\HackingCase`, le même chemin que le case voulait utiliser → séparé en mettant le case dans `C:\Autopsy\` (bonne pratique de toute façon).
 - **Métadonnées de case corrompues** (`.aut` illisible) après une première création interrompue → suppression du dossier et recréation propre.
 - **Keyword Search sans index** : premier message « No files were indexed » car le module n'avait pas indexé → relancé seul via clic droit sur la source → *Run Ingest Modules* → *Keyword Search* (indexation Solr, l'étape la plus longue).
 - **Plantage d'Autopsy** (consommation mémoire Solr sur VM) → le case étant sauvegardé sur disque, réouverture via *Open Recent Case* sans rien reperdre.
-- **Fuseau horaire d'affichage** : laissé sur GMT+1 (fuseau de l'analyste) → les horodatages s'affichent en « WAT ». Le vrai fuseau de la machine (US) fait partie des questions encore à traiter (Q4) ; à corriger ensuite dans les réglages de la source pour un affichage exact.
+- **Fuseau horaire d'affichage** : laissé sur GMT+1 (fuseau de l'analyste) → les horodatages s'affichent en « WAT », alors que la machine est en **Central (UTC−6)**, soit **7 h d'écart**. Pour un affichage exact des dates, régler la source Autopsy sur « Central ».
+- **Ruche SAM illisible** (`Access is denied`) même en administrateur : c'est la protection normale du SAM (lisible par SYSTEM seulement). Contournable par prise de possession de la clé hors-ligne ou par un parseur dédié (RegRipper).
+- **Erreur de lecture d'un octet** du `ShutdownTime` détectée par contrôle de cohérence (date postérieure à la saisie, cf. Q8).
 
 ## Limites et réflexion critique
 
