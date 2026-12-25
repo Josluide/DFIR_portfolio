@@ -29,7 +29,7 @@
 | 4 | SP 23 — Registre Windows (Run, USBSTOR, UserAssist) | Terminée | 21 déc. 2026 |
 | 4 | SP 24 — Preuve d'exécution (Prefetch / AmCache) | Terminée | 21 déc. 2026 |
 | 4 | SP 25 — Journaux d'événements Windows | Terminée | 21 déc. 2026 |
-| 5 | SP 26 — Enquête complète Autopsy (NIST Hacking Case) | En cours | 24 déc. 2026 |
+| 5 | SP 26 — Enquête complète Autopsy (NIST Hacking Case) | Terminé | 25 déc. 2026 |
 
 ## Ajouter une SP
 
