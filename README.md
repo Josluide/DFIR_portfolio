@@ -30,9 +30,10 @@ Portfolio de travaux pratiques en investigation numérique (Digital Forensics & 
 | [Bloc 3](bloc3-live-forensics/README.md) | Live forensics (volatiles, RAM, navigateur) (SP 15 à 22) | Terminé |
 | [Bloc 4](bloc4-artefacts-windows/README.md) | Artefacts Windows (registre, exécution, logs) (SP 23 à 25) | Terminé |
 | [Bloc 5](bloc5-enquete-autopsy/README.md) | Enquête complète avec Autopsy (SP 26) | Terminé |
+| [Bloc 6](bloc6-reverse-processus/README.md) | Reverse engineering & analyse de processus (SP 27 à 28) | Terminé |
 
 Les blocs 1 à 3 correspondent au TP de formation (22 séquences). Les blocs suivants sont une **extension**
-pour approfondir les compétences d'investigation (artefacts Windows, logs, Autopsy, analyse de processus).
+pour approfondir les compétences d'investigation (artefacts Windows, logs, Autopsy, reverse engineering).
 
 Avancement détaillé et méthode d'ajout : [SUIVI.md](SUIVI.md).
 

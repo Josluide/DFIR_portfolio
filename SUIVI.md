@@ -30,6 +30,8 @@
 | 4 | SP 24 — Preuve d'exécution (Prefetch / AmCache) | Terminée | 21 déc. 2026 |
 | 4 | SP 25 — Journaux d'événements Windows | Terminée | 21 déc. 2026 |
 | 5 | SP 26 — Enquête complète Autopsy (NIST Hacking Case) | Terminé | 25 déc. 2026 |
+| 6 | SP 27 — Reverse : analyse statique (strings, objdump, radare2) | Terminée | 30 déc. 2026 |
+| 6 | SP 28 — Reverse : analyse dynamique (ltrace, gdb) | Terminée | 30 déc. 2026 |
 
 ## Ajouter une SP
 
